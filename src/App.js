@@ -29,6 +29,11 @@ function App() {
           </Container>
         </Navbar>
 
+        <h1>
+          My First React App
+        </h1>
+
+        <div style={{display:'flex', gap:'25px', padding:'15px'}}>
         {/* SIMPLE CARD WITH HEADER AND BUTTON */}
         <Card>
           <Card.Header>Featured</Card.Header>
@@ -40,6 +45,7 @@ function App() {
             <Button variant="primary">Go somewhere</Button>
           </Card.Body>
         </Card>
+        
 
         {/* CARD WITH TITLE, SUBTITLE, TEXT AND LINKS */}
         <Card style={{ width: '18rem' }}>
@@ -90,6 +96,7 @@ function App() {
             <Card.Link href="#">Another Link</Card.Link>
           </Card.Body>
         </Card>
+        </div>
 
         {/* SIMPLE FORM INPUT WITH LABEL AND HELP TEXT */}
         <Form.Label htmlFor="inputPassword5">Password</Form.Label>
